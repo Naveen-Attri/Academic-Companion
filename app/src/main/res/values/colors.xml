@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#0D47A1</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="secondary">#00897B</color>
+    <color name="on_secondary">#FFFFFFFF</color>
+    <color name="tertiary">#F57C00</color>
+    <color name="on_tertiary">#FFFFFFFF</color>
+
+    <color name="background_light">#F4F7FB</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="on_surface_light">#1B2430</color>
+
+    <color name="background_dark">#0B1B2B</color>
+    <color name="surface_dark">#1E2A38</color>
+    <color name="on_surface_dark">#E6EDF5</color>
+
+    <color name="error">#C62828</color>
+</resources>

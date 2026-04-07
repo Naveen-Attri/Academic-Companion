@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menuStudentHome"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="@string/student_home" />
+
+    <item
+        android:id="@+id/menuStudentAttendance"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="@string/attendance" />
+
+    <item
+        android:id="@+id/menuStudentNotices"
+        android:icon="@android:drawable/ic_dialog_info"
+        android:title="@string/notices" />
+
+    <item
+        android:id="@+id/menuStudentProfile"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="@string/profile" />
+
+</menu>
+

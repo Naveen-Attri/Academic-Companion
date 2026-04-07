@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "865523078398",
+    "project_id": "academic-companion-id",
+    "storage_bucket": "academic-companion-id.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:865523078398:android:b531f9c92960c1a9e541af",
+        "android_client_info": {
+          "package_name": "com.classproject.academic_companion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJssM8l2YIQZ3W7J6PavN8v69PuAtieF0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

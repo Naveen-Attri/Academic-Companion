@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Smart Attendance + Student Dashboard</string>
+
+    <string name="splash_tagline">Track attendance smarter</string>
+
+    <string name="login_title">Sign in</string>
+    <string name="login_subtitle">Access your academic dashboard</string>
+    <string name="signup_title">Create your account</string>
+    <string name="signup_subtitle">Get started with your academic workspace</string>
+
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="full_name">Full name</string>
+    <string name="select_role">Select role</string>
+    <string name="role_student">Student</string>
+    <string name="role_teacher">Teacher</string>
+
+    <string name="login">Login</string>
+    <string name="create_account">Sign Up</string>
+    <string name="already_have_account_login">Already have an account? Login</string>
+    <string name="no_account_signup">No account? Sign up</string>
+    <string name="forgot_password">Forgot password?</string>
+
+    <string name="student_home">Home</string>
+    <string name="attendance">Attendance</string>
+    <string name="notices">Notices</string>
+    <string name="profile">Profile</string>
+
+    <string name="teacher_dashboard">Dashboard</string>
+    <string name="analytics">Analytics</string>
+    <string name="students">Students</string>
+</resources>
